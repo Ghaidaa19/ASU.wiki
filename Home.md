@@ -8,5 +8,6 @@
 the edugate is an online system for ASU Uni.
 you can find your courses , marks, and your phd.
 ### how to login
+![ASU](https://github.com/Ghaidaa19/ASU/blob/main/SC.png)
 1. you must have an uni account to access 
 2. you have to register to current semester 
