@@ -32,6 +32,6 @@ the edugate is an online system for ASU Uni.you can find your courses , marks, a
 8. finally save your changes 
 ![save](https://github.com/Ghaidaa19/ASU/blob/main/save2).png)
 9. if you want to delete your file  press the trash icon then select the file you want to remove then delete it 
-
+https://github.com/Ghaidaa19/ASU/blob/main/delete.png
 
 
