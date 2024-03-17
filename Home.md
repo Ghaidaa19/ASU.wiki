@@ -5,7 +5,7 @@
 
 3.[how to upload your hw](#how-to-upload-your-hw) 
 ## what is edugate
-the edugate is an online system for ASU Uni.you can find your courses , marks, and your phd.
+the edugate is an online system for ASU Uni.you can find your courses , marks, and your hw.
 ![ASU](https://github.com/Ghaidaa19/ASU/blob/main/Screenshot%202024-03-17%20151919.png)
 
 ### how to login
