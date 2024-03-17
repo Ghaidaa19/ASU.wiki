@@ -28,7 +28,7 @@ the edugate is an online system for ASU Uni.you can find your courses , marks, a
 6. pick the file you want to upload
 ![pick](https://github.com/Ghaidaa19/ASU/blob/main/file2.png)
 7. then press upload bottom 
-
+![upload](https://github.com/Ghaidaa19/ASU/blob/main/upload.png)
 8. finally save your changes 
 9. if you want to delete your file  press the trash icon then select the file you want to remove then delete it 
 
