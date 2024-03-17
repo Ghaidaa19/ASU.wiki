@@ -19,7 +19,8 @@ the edugate is an online system for ASU Uni.you can find your courses , marks, a
 ![sub](https://github.com/Ghaidaa19/ASU/blob/main/scs1.png)
 2. choose between add file or write a text 
 ![file or text](https://github.com/Ghaidaa19/ASU/blob/main/scs.png)
-3. if you choose write a text you can write your solution of the hw and then press save changes 
+3. if you choose write a text you can write your solution of the hw and then press save changes
+![text](https://github.com/Ghaidaa19/ASU/blob/main/text.png) 
 4. if you choose upload file you will press at drag and drop file or press the file icon 
 5. then press on choose file bottom 
 6. pick the file you want to upload
