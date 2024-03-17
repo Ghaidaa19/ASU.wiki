@@ -17,5 +17,5 @@ the edugate is an online system for ASU Uni.you can find your courses , marks, a
 ### how to upload your hw 
 1. first press add submitission   
 
-
+![sub](https://github.com/Ghaidaa19/ASU/blob/main/scs.png)
 
