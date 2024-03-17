@@ -6,27 +6,36 @@
 3.[how to upload your hw](#how-to-upload-your-hw) 
 ## what is edugate
 the edugate is an online system for ASU Uni.you can find your courses , marks, and your hw.
+<br/><br/><br/>
 ![ASU](https://github.com/Ghaidaa19/ASU/blob/main/Screenshot%202024-03-17%20151919.png)
 
 ### how to login
 1. you must have an uni account to access 
 2. you have to enter your emai and password 
+<br/><br/><br/>
 ![ASU](https://github.com/Ghaidaa19/ASU/blob/main/SC.png)
  
 ### how to upload your hw 
-1. first press add submission   
+1. first press add submission
+<br/><br/><br/>   
 ![sub](https://github.com/Ghaidaa19/ASU/blob/main/scs1.png)
 2. choose between add file or write a text 
+<br/><br/><br/>
 ![file or text](https://github.com/Ghaidaa19/ASU/blob/main/scs.png)
 3. if you choose write a text you can write your solution of the hw and then press save changes
+<br/><br/><br/>
 ![text](https://github.com/Ghaidaa19/ASU/blob/main/text.png) 
 4. if you choose upload file you will press at drag and drop file or press the file icon 
+<br/><br/><br/>
 ![file](https://github.com/Ghaidaa19/ASU/blob/main/file.png)
 5. then press on choose file bottom
+<br/><br/><br/>
 ![choose](https://github.com/Ghaidaa19/ASU/blob/main/choose.png) 
 6. pick the file you want to upload
+<br/><br/><br/>
 ![pick](https://github.com/Ghaidaa19/ASU/blob/main/file2.png)
-7. then press upload bottom 
+7. then press upload bottom
+<br/><br/><br/> 
 ![upload](https://github.com/Ghaidaa19/ASU/blob/main/upload.png)
 8. finally save your changes
  
